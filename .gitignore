@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Avito private datasets
+data/
+*.csv
+
+# Model artifacts
+models/
+checkpoints/
+outputs/
+
+# Local environment
+.DS_Store
+.venv/
+.env
+.virtual_documents/
+.venv_reproduction/
