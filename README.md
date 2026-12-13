@@ -1,6 +1,5 @@
 # Avito Price Extraction
 
-Решение отборочного задания Avito Data Science Bootcamp 2027.
 
 ## О задаче
 
